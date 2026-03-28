@@ -1,0 +1,113 @@
+body{
+  margin:0px;
+  background-color: white;
+}
+.nav{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  height: 70px;
+  background: linear-gradient(to right , rgb(255, 213, 0), orange);
+  text-align: center;
+}
+#logo{
+  margin-top: 0px;
+}
+.nav a{
+  margin-top: 20px;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: cursive;
+  color: rgb(0, 0, 255);
+  font-weight: bolder;
+}
+button{
+  margin-top: 15px;
+  width: 80px;
+  height: 40px;
+  background-color: blue;
+  border: none;
+  border-radius: 30px;
+}
+
+.container{
+  text-align: center;
+  margin-top: 100px;
+  margin-left: 60px;
+  background-color: rgb(234, 232, 232);
+  width: 1400px;
+  height: 800px;
+}
+.image{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+
+}
+.box{
+  width: 300px;
+  height: 200px;
+  color: white;
+}
+.box1{
+  background-image: url(box1.jpg);
+  background-size: cover;
+}
+.box2{
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyThNsWTWPb3Z4fsQVBP8Tpf5N-mdIOQ1wCg&s);
+  background-size: cover;
+}
+.box3{
+  background-image:url(box3.jpg);
+  background-size: cover;
+}
+.box4{
+ background-image: url(box4.jpg);
+ background-size: cover; 
+}
+.box5{
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqN8hJQRv-BsqxmnSUc4sfn01J9wf43YH41A&s);
+  background-size: cover;
+}
+.box6{
+  background-image: url(https://sc0.blr1.cdn.digitaloceanspaces.com/article/158348-ctcyuylcss-1619669266.jpg);
+  background-size: cover;
+}
+.box7{
+  background-image: url(https://gallery.chennaisuperkings.com/PROD/GALLERY_CONTENT/GALLERY_IMAGES/CSKGAL_IMG20180516011139670294.jpg);
+  background-size: cover;
+}
+.box8{
+  background-image: url(https://s.ndtvimg.com/images/content/2014/nov/806/chennai-super-kings-jadeja.jpg);
+  background-size: cover;
+}
+.box9{
+  background-image: url(https://c.ndtvimg.com/csk-win-bcci_625x300_1527478325856.jpg?output-quality=80&downsize=639:*);
+  background-size: cover;
+}
+.box10{
+  background-image: url(https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2020/05/pjimage-2020-05-08t101720-1588913264.jpg);
+  background-size: cover;
+}
+.box11{
+  background-image: url(https://static.cricbuzz.com/a/img/v1/i1/c117045/heavy-weights-chennai-super-kings-clinched-their-first-ipl-title-in-2010.jpg?d=high&p=det);
+  background-size: cover;
+}
+.box12{
+  background-image: url(https://easternmirror-assets.s3.ap-south-1.amazonaws.com/images/2021/09/2021_9img30_Sep_2021_PTI09_30_2021_000256B.jpg);
+  background-size: cover;
+}
+
+.box{
+  border-radius: 20px;
+}
+
+
+
+
+
+

@@ -1,0 +1,159 @@
+body{
+  margin:0px;
+  background-color: white;
+}
+.nav{
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  height: 70px;
+  background: linear-gradient(to right , rgb(255, 213, 0), orange);
+  text-align: center;
+}
+#logo{
+  margin-top: 0px;
+}
+.nav a{
+  margin-top: 20px;
+  text-decoration: none;
+  font-size: 18px;
+  font-family: cursive;
+  color: rgb(0, 0, 255);
+  font-weight: bolder;
+}
+button{
+  margin-top: 15px;
+  width: 80px;
+  height: 40px;
+  background-color: blue;
+  border: none;
+  border-radius: 30px;
+}
+.link a{
+  position: relative;
+  top: 20px;
+  margin-left: 20px;
+  text-decoration: none;
+  color: rgb(73, 73, 237);
+  font-size: 18px;
+}
+.main{
+  width: 1500px;
+  height: 2800px;
+  margin:100px auto;
+  background-color: rgb(226, 226, 226);
+}
+.header{
+  text-align: center;
+  color: rgb(0, 0, 255);;
+}
+.wk{
+  display: flex;
+  flex-direction: row;
+}
+.box{
+  width: 300px;
+  height: 300px;
+  flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  margin:50px auto; 
+  text-align: center;
+}
+.box1{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team1playerImgNoBg_1773206232679.png);
+    background-size:cover ;
+}
+.box2{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team50playerImgNoBg_1773207257969.png);
+    background-size:cover ;
+}
+.box3{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team53playerImgNoBg_1773206702889.png);
+    background-size:cover ;
+}
+.box4{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team49playerImgNoBg_1773208996000.png);
+    background-size:cover ;
+}
+.box5{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team4playerImgNoBg_1773207316332.png);
+    background-size:cover ;
+}
+.box6{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team45playerImgNoBg_1773208902161.png);
+    background-size:cover ;
+}
+.box7{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team58playerImgNoBg_1773379183176.png);
+    background-size:cover ;
+}
+.box8{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team54playerImgNoBg_1773206785917.png);
+    background-size:cover ;
+}
+.box9{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team46playerImgNoBg_1773208945125.png);
+    background-size:cover ;
+}
+.box10{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team55playerImgNoBg_1773206880148.png);
+    background-size:cover ;
+}
+.box11{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team12playerImgNoBg_1773208221215.png);
+    background-size:cover ;
+}
+.box12{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team56playerImgNoBg_1773206941099.png);
+    background-size:cover ;
+}
+.box13{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team59playerImgNoBg_1773207152530.png);
+    background-size:cover ;
+}
+.box14{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team13playerImgNoBg_1773379207442.png);
+    background-size:cover ;
+}
+.box15{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team9playerImgNoBg_1773208333913.png);
+    background-size:cover ;
+}
+.box16{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team52playerImgNoBg_1773206632903.png);
+    background-size:cover ;
+}
+.box17{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team51playerImgNoBg_1773206570529.png);
+    background-size:cover ;
+}
+.box18{
+    background-image: url(https://gallery.chennaisuperkings.com/PROD/TEAM/Team43playerImgNoBg_1773209148564.png);
+    background-size:cover ;
+}
+
+.box h2{
+  color: rgb(11, 52, 185);
+  position: relative;
+  top: 200px;
+}
+.box:hover{
+  width: 400px;
+  height: 400px;
+  box-shadow: 0 4px 30px rgb(229, 203, 35);
+}
+.bat{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
